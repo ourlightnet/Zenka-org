@@ -234,8 +234,8 @@ export default function AboutPage() {
             Argentina, she is now based in Sedona, Arizona. Zenka is also
             the architect of the Dream Machine, a living experiment in new
             economies, contributionism, conscious capital, and joy-filled
-            civilization design. Through the Dream Machine, over $1.5
-            million has been raised and granted toward visionary prototypes
+            civilization design. Through the Dream Machine, she has raised and
+            distributed $2.78 million toward visionary prototypes
             spanning sustainable fashion labs, collaborative media studios,
             water research, cultural experiments, and Indigenous-led
             initiatives around the world.
